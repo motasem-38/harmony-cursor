@@ -1,0 +1,326 @@
+{
+  "pointer": {
+    "silhouette_iou": 0.9113,
+    "global_binary_ssim": 0.9073,
+    "symmetric_contour_chamfer_96px": 1.255,
+    "reference_bounds_in_crop": [
+      1,
+      2,
+      83,
+      84
+    ],
+    "output_bounds_at_256": [
+      26,
+      29,
+      199,
+      199
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "help": {
+    "silhouette_iou": 0.8616,
+    "global_binary_ssim": 0.8822,
+    "symmetric_contour_chamfer_96px": 0.8626,
+    "reference_bounds_in_crop": [
+      0,
+      5,
+      102,
+      102
+    ],
+    "output_bounds_at_256": [
+      26,
+      26,
+      241,
+      237
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "text": {
+    "silhouette_iou": 0.845,
+    "global_binary_ssim": 0.8823,
+    "symmetric_contour_chamfer_96px": 1.0791,
+    "reference_bounds_in_crop": [
+      1,
+      3,
+      54,
+      90
+    ],
+    "output_bounds_at_256": [
+      74,
+      36,
+      182,
+      220
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "precision": {
+    "silhouette_iou": 0.8733,
+    "global_binary_ssim": 0.9057,
+    "symmetric_contour_chamfer_96px": 0.7386,
+    "reference_bounds_in_crop": [
+      4,
+      4,
+      93,
+      92
+    ],
+    "output_bounds_at_256": [
+      31,
+      31,
+      225,
+      225
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "unavailable": {
+    "silhouette_iou": 0.8787,
+    "global_binary_ssim": 0.8359,
+    "symmetric_contour_chamfer_96px": 2.2118,
+    "reference_bounds_in_crop": [
+      0,
+      5,
+      90,
+      90
+    ],
+    "output_bounds_at_256": [
+      41,
+      41,
+      215,
+      215
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "background": {
+    "silhouette_iou": 0.8026,
+    "global_binary_ssim": 0.8415,
+    "symmetric_contour_chamfer_96px": 0.8575,
+    "reference_bounds_in_crop": [
+      0,
+      6,
+      116,
+      104
+    ],
+    "output_bounds_at_256": [
+      27,
+      30,
+      250,
+      222
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "busy": {
+    "silhouette_iou": 0.6463,
+    "global_binary_ssim": 0.7253,
+    "symmetric_contour_chamfer_96px": 0.642,
+    "reference_bounds_in_crop": [
+      6,
+      4,
+      106,
+      105
+    ],
+    "output_bounds_at_256": [
+      36,
+      32,
+      220,
+      224
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "progress": {
+    "silhouette_iou": 0.5548,
+    "global_binary_ssim": 0.6019,
+    "symmetric_contour_chamfer_96px": 1.9658,
+    "reference_bounds_in_crop": [
+      2,
+      7,
+      101,
+      108
+    ],
+    "output_bounds_at_256": [
+      36,
+      36,
+      220,
+      220
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "wait": {
+    "silhouette_iou": 0.7553,
+    "global_binary_ssim": 0.7236,
+    "symmetric_contour_chamfer_96px": 3.7406,
+    "reference_bounds_in_crop": [
+      1,
+      3,
+      81,
+      100
+    ],
+    "output_bounds_at_256": [
+      53,
+      35,
+      203,
+      221
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "move": {
+    "silhouette_iou": 0.7977,
+    "global_binary_ssim": 0.8327,
+    "symmetric_contour_chamfer_96px": 1.1535,
+    "reference_bounds_in_crop": [
+      3,
+      6,
+      119,
+      110
+    ],
+    "output_bounds_at_256": [
+      26,
+      26,
+      230,
+      230
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "vertical-resize": {
+    "silhouette_iou": 0.8282,
+    "global_binary_ssim": 0.876,
+    "symmetric_contour_chamfer_96px": 1.0054,
+    "reference_bounds_in_crop": [
+      7,
+      5,
+      54,
+      107
+    ],
+    "output_bounds_at_256": [
+      80,
+      26,
+      176,
+      230
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "horizontal-resize": {
+    "silhouette_iou": 0.8396,
+    "global_binary_ssim": 0.8904,
+    "symmetric_contour_chamfer_96px": 0.8442,
+    "reference_bounds_in_crop": [
+      1,
+      9,
+      119,
+      57
+    ],
+    "output_bounds_at_256": [
+      21,
+      80,
+      235,
+      176
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "nw-se-resize": {
+    "silhouette_iou": 0.7463,
+    "global_binary_ssim": 0.7808,
+    "symmetric_contour_chamfer_96px": 2.0691,
+    "reference_bounds_in_crop": [
+      2,
+      6,
+      93,
+      96
+    ],
+    "output_bounds_at_256": [
+      40,
+      40,
+      216,
+      216
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "ne-sw-resize": {
+    "silhouette_iou": 0.6989,
+    "global_binary_ssim": 0.7399,
+    "symmetric_contour_chamfer_96px": 2.2987,
+    "reference_bounds_in_crop": [
+      4,
+      9,
+      100,
+      98
+    ],
+    "output_bounds_at_256": [
+      40,
+      40,
+      216,
+      216
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "scroll": {
+    "silhouette_iou": 0.9227,
+    "global_binary_ssim": 0.946,
+    "symmetric_contour_chamfer_96px": 0.5726,
+    "reference_bounds_in_crop": [
+      6,
+      8,
+      55,
+      98
+    ],
+    "output_bounds_at_256": [
+      83,
+      41,
+      173,
+      215
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "link": {
+    "silhouette_iou": 0.9275,
+    "global_binary_ssim": 0.9321,
+    "symmetric_contour_chamfer_96px": 0.4847,
+    "reference_bounds_in_crop": [
+      0,
+      3,
+      173,
+      206
+    ],
+    "output_bounds_at_256": [
+      31,
+      17,
+      195,
+      204
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "grabbing": {
+    "silhouette_iou": 0.956,
+    "global_binary_ssim": 0.9412,
+    "symmetric_contour_chamfer_96px": 0.5356,
+    "reference_bounds_in_crop": [
+      0,
+      3,
+      156,
+      154
+    ],
+    "output_bounds_at_256": [
+      59,
+      81,
+      204,
+      221
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  },
+  "grab": {
+    "silhouette_iou": 0.9558,
+    "global_binary_ssim": 0.9531,
+    "symmetric_contour_chamfer_96px": 0.2966,
+    "reference_bounds_in_crop": [
+      2,
+      4,
+      179,
+      208
+    ],
+    "output_bounds_at_256": [
+      40,
+      32,
+      204,
+      221
+    ],
+    "note": "Thresholded screenshot comparison after independent uniform fit; not proof of visual approval."
+  }
+}

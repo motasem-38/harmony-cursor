@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Busy</title>
+  <metadata>{"role":"busy","hotspot":[50,50],"reference":true,"animation":{"frames":20,"delay_ms":50,"center":[50,50]}}</metadata>
+  <g id="activity" transform="rotate(0 50 50)" fill="none" stroke-width="7.2" stroke-linecap="round">
+    <path d="M50 16 V29 M69.985 22.493 L62.343 33.011 M82.336 39.493 L69.972 43.511" stroke="#2ec8fd"/>
+    <path d="M82.336 60.507 L69.972 56.489 M69.985 77.507 L62.343 66.989 M50 84 V71 M30.015 77.507 L37.657 66.989 M17.664 60.507 L30.028 56.489 M17.664 39.493 L30.028 43.511 M30.015 22.493 L37.657 33.011" stroke="#7e8a9e"/>
+  </g>
+</svg>

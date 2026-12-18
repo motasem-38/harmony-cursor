@@ -1,0 +1,36 @@
+$ErrorActionPreference = 'Stop'
+$schemeName = 'Harmony Cursor — Dark'
+$registry = 'HKCU:\Control Panel\Cursors\Schemes'
+$destination = Join-Path $env:LOCALAPPDATA 'Harmony-Cursor-Dark'
+if (Test-Path -LiteralPath $destination) { throw 'Destination exists; nothing changed. Restore/remove your old Harmony installation first.' }
+if ((Get-ItemProperty -LiteralPath $registry -ErrorAction SilentlyContinue).PSObject.Properties.Name -contains $schemeName) { throw 'Scheme exists; nothing changed.' }
+$files = @@FILES@@
+foreach ($file in $files) {
+    if (!(Test-Path -LiteralPath (Join-Path $PSScriptRoot $file) -PathType Leaf)) { throw "Missing asset: $file" }
+}
+$createdDestination = $false
+$copiedFiles = @()
+try {
+    New-Item -ItemType Directory -Path $destination | Out-Null
+    $createdDestination = $true
+    foreach ($file in $files) {
+        [System.IO.File]::Copy((Join-Path $PSScriptRoot $file), (Join-Path $destination $file), $false)
+        $copiedFiles += $file
+    }
+    $roles = @@ROLES@@
+    $value = ($roles | ForEach-Object { Join-Path $destination $_ }) -join ','
+    if (!(Test-Path -LiteralPath $registry)) { New-Item -Path $registry | Out-Null }
+    New-ItemProperty -LiteralPath $registry -Name $schemeName -PropertyType String -Value $value | Out-Null
+} catch {
+    $failure = $_
+    if ($createdDestination) {
+        foreach ($file in $copiedFiles) {
+            Remove-Item -LiteralPath (Join-Path $destination $file) -ErrorAction SilentlyContinue
+        }
+        # Preserve any unrelated files; remove the newly created directory only if empty.
+        try { [System.IO.Directory]::Delete($destination, $false) } catch { }
+        if (Test-Path -LiteralPath $destination) { Write-Warning "Cleanup incomplete. Inspect $destination and follow INSTALL.md; preserve unrelated files." }
+    }
+    throw $failure
+}
+Write-Host 'Scheme registered, NOT activated. Open main.cpl > Pointers, save your current scheme, select Harmony Cursor — Dark, and Apply.'

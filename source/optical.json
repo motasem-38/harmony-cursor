@@ -1,0 +1,13 @@
+{
+  "minimum_outline_pixels": {
+    "16": 1.0,
+    "20": 0.9,
+    "24": 0.9
+  },
+  "minimum_badge_keyline_pixels": {
+    "16": 0.5,
+    "20": 0.5,
+    "24": 0.5
+  },
+  "notes": "At 16\u201324 px, keep thin hand outlines visible. All contours still render from SVG. Larger sizes retain reference-derived normalized strokes."
+}

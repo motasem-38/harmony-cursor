@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Link</title>
+  <metadata>{"role":"link","hotspot":[30,9],"reference":true}</metadata>
+  <g transform="translate(30 9) scale(.86) translate(-30 -9) translate(11 7) scale(.42)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47.5 117 L32.5 25 C28.75 2 60.5 -4 64.5 20 L75.5 86 V72 C75.5 49 105 49 105 72 V87 V76 C105 57 135.5 58 135.5 78 V90 V88 C135.5 71 166.5 71 166.5 93 V116 C166.5 163 145 194.8 103 194.8 C68 194.8 45 179 29 155 L7 122 C-3 107 4 91 18 93 C28.5 94.5 38 107 47.5 117 Z" fill="#020303" stroke="#fbfaf7" stroke-width="12.2"/>
+    <path d="M77.5 121 L83 153 M104.5 119 V153 M131.5 121 L126 153" fill="none" stroke="#5a5d64" stroke-width="8.9"/>
+  </g>
+</svg>

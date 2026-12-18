@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Background</title>
+  <metadata>{"role":"background","hotspot":[17,15],"reference":true,"animation":{"frames":20,"delay_ms":50,"center":[80,69]}}</metadata>
+  <path d="M13.304 22.436 C11.7552 14.9648 20.24544 11.51168 28.44 15.968 L62.584 34.536 C69.4128 38.2496 70.7504 47.17984 63.464 49.672 L51.32 53.8256 Q48.284 54.864 45.5472 57.152 L34.6 66.304 C29.67376 70.4224 22.5968 67.2632 21.048 59.792 Z" fill="#020303" stroke="#fbfaf7" stroke-width="4.8" stroke-linejoin="round"/>
+  <g transform="translate(80 69) scale(.96) translate(-80 -69)">
+  <circle cx="80" cy="69" r="15.2" fill="none" stroke="#7e8a9e" stroke-width="6.5"/>
+  <g id="activity" transform="rotate(0 80 69)">
+    <path d="M88.055 81.890 A15.2 15.2 0 1 1 95.163 70.060" fill="none" stroke="#2ec8fd" stroke-width="6.5"/>
+  </g>
+  </g>
+</svg>

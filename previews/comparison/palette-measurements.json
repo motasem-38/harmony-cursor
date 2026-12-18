@@ -1,0 +1,82 @@
+{
+  "outline": {
+    "reference_box": [
+      829,
+      400,
+      830,
+      401
+    ],
+    "measured_rgb": [
+      251,
+      250,
+      247
+    ],
+    "chosen_token": "#fbfaf7",
+    "delta_e_76": 0.0,
+    "note": "D65 CIELAB distance from selected screenshot core, not recovery of the original palette."
+  },
+  "body": {
+    "reference_box": [
+      240,
+      410,
+      241,
+      411
+    ],
+    "measured_rgb": [
+      1,
+      1,
+      0
+    ],
+    "chosen_token": "#020303",
+    "delta_e_76": 0.7045,
+    "note": "D65 CIELAB distance from selected screenshot core, not recovery of the original palette."
+  },
+  "accent": {
+    "reference_box": [
+      1125,
+      568,
+      1138,
+      580
+    ],
+    "measured_rgb": [
+      46,
+      200,
+      253
+    ],
+    "chosen_token": "#2ec8fd",
+    "delta_e_76": 0.0,
+    "note": "D65 CIELAB distance from selected screenshot core, not recovery of the original palette."
+  },
+  "secondary": {
+    "reference_box": [
+      791,
+      579,
+      800,
+      598
+    ],
+    "measured_rgb": [
+      126,
+      138,
+      158
+    ],
+    "chosen_token": "#7e8a9e",
+    "delta_e_76": 0.0,
+    "note": "D65 CIELAB distance from selected screenshot core, not recovery of the original palette."
+  },
+  "detail": {
+    "reference_box": [
+      813,
+      160,
+      819,
+      185
+    ],
+    "measured_rgb": [
+      90,
+      93,
+      100
+    ],
+    "chosen_token": "#5a5d64",
+    "delta_e_76": 0.0,
+    "note": "D65 CIELAB distance from selected screenshot core, not recovery of the original palette."
+  }
+}

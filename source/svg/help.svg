@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Help</title>
+  <metadata>{"role":"help","hotspot":[17,30],"reference":true}</metadata>
+  <path transform="translate(0 15)" d="M12.8 23.45 C11.04 14.96 20.688 11.036 30 16.1 L68.8 37.2 C76.56 41.42 78.08 51.568 69.8 54.4 L56 59.12 Q52.55 60.3 49.44 62.9 L37 73.3 C31.402 77.98 23.36 74.39 21.6 65.9 Z" fill="#020303" stroke="#fbfaf7" stroke-width="4.8" stroke-linejoin="round"/>
+  <g transform="translate(84.2 27.1) scale(.85) translate(-84.2 -27.1)">
+  <g transform="translate(3.5 6.5)">
+    <path data-keyline="hook" d="M70 12 C72 1 91 3 88 15 C87 21 77 21 78 29" fill="none" stroke="#020303" stroke-width="8.5" stroke-linecap="round"/>
+    <circle data-keyline="dot" cx="78" cy="37" r="4.7" fill="#020303"/>
+    <path d="M70 12 C72 1 91 3 88 15 C87 21 77 21 78 29" fill="none" stroke="#fbfaf7" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="78" cy="37" r="3.2" fill="#fbfaf7"/>
+  </g>
+  </g>
+</svg>

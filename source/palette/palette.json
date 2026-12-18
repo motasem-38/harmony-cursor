@@ -1,0 +1,23 @@
+{
+  "palette": {
+    "body": "#020303",
+    "outline": "#fbfaf7",
+    "accent": "#2ec8fd",
+    "secondary": "#7e8a9e",
+    "detail": "#5a5d64"
+  },
+  "source": {
+    "image": "reference/harmony-board.png (not redistributed)",
+    "dimensions": [1672, 941],
+    "review": "docs/reviews/A-reference.md",
+    "coordinates": "Original screenshot pixels; regions are [left, top, right, bottom] with right/bottom exclusive.",
+    "limitations": "Flattened RGB screenshot measurements, not recovered original vector tokens; body is a chosen near-black rather than the exact sampled pixel."
+  },
+  "measurements": {
+    "body": {"element": "Pointer black interior", "pixel": [240, 410], "rgb": [1, 1, 0], "hex": "#010100"},
+    "outline": {"element": "Text light edge", "pixel": [829, 400], "rgb": [251, 250, 247], "hex": "#fbfaf7"},
+    "accent": {"element": "Upper hourglass sand", "region": [1125, 568, 1138, 580], "mean_rgb": [46, 200, 253], "hex": "#2ec8fd"},
+    "secondary": {"element": "Progress left band", "region": [791, 579, 800, 598], "mean_rgb": [126, 138, 158], "hex": "#7e8a9e"},
+    "detail": {"element": "Link center palm mark", "region": [813, 160, 819, 185], "mean_rgb": [90, 93, 100], "hex": "#5a5d64"}
+  }
+}

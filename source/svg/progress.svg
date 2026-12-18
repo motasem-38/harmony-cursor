@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Progress</title>
+  <metadata>{"role":"progress","hotspot":[50,50],"reference":true,"animation":{"frames":20,"delay_ms":50,"center":[50,50]}}</metadata>
+  <circle cx="50" cy="50" r="31.2" fill="none" stroke="#7e8a9e" stroke-width="9.2"/>
+  <g id="activity" transform="rotate(0 50 50)">
+    <path d="M50 18.8 A31.2 31.2 0 0 1 72.062 72.062" fill="none" stroke="#2ec8fd" stroke-width="9.2"/>
+  </g>
+</svg>

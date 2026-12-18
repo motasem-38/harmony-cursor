@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Alias — supplemental</title>
+  <metadata>{"role":"alias","hotspot":[17,15],"reference":false}</metadata>
+  <path d="M12.8 23.45 C11.04 14.96 20.688 11.036 30 16.1 L68.8 37.2 C76.56 41.42 78.08 51.568 69.8 54.4 L56 59.12 Q52.55 60.3 49.44 62.9 L37 73.3 C31.402 77.98 23.36 74.39 21.6 65.9 Z" fill="#020303" stroke="#fbfaf7" stroke-width="4.8" stroke-linejoin="round"/>
+  <g transform="translate(2 3) translate(73.9 71.5) scale(.85) translate(-73.9 -71.5)">
+  <path d="M57 88 V75 C57 63 68 62 78 62 V55 L91 67 L78 79 V72 C69 72 66 73 66 81 V88 Z" fill="#020303" stroke="#fbfaf7" stroke-width="3.8" stroke-linejoin="round"/>
+  </g>
+</svg>

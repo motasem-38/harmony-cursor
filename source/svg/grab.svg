@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Harmony Grab</title>
+  <metadata>{"role":"grab","hotspot":[50,50],"reference":true}</metadata>
+  <g transform="translate(50 50) scale(.86) translate(-50 -50) translate(12 8) scale(.42)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 119 L39 35 C37.5 17 68.5 15 70 33 L74.5 87 L72.5 21 C71.75 -3.75 104.5 -3.75 104.5 21 V87 V36 C104.5 14 135.5 14 135.5 36 V90 V55 C135.5 33.5 166.5 33.5 166.5 55 V116 C166.5 163 145 194.8 103 194.8 C68 194.8 44 179 28 155 L6 122 C-4 107 3 90 17 92.5 C28.2 94.5 37 109 46 119 Z" fill="#020303" stroke="#fbfaf7" stroke-width="12.2"/>
+    <path d="M77.5 121 L83 153 M104.5 119 V153 M131.5 121 L126 153" fill="none" stroke="#5a5d64" stroke-width="8.9"/>
+  </g>
+</svg>
